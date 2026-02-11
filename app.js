@@ -51,8 +51,8 @@ function setUserMarker(lat, lon) {
   if (userMarker) map.removeLayer(userMarker);
   userMarker = L.circleMarker([lat, lon], {
     radius: 10,
-    fillColor: '#6b9b6b',
-    color: '#1a1612',
+    fillColor: '#d4af37',
+    color: '#1a0f12',
     weight: 2,
     opacity: 1,
     fillOpacity: 0.9
@@ -73,8 +73,8 @@ function addResultMarker(feature, lat, lon) {
 
   const marker = L.circleMarker([lat, lon], {
     radius: 8,
-    fillColor: '#e8a838',
-    color: '#1a1612',
+    fillColor: '#e91e8c',
+    color: '#1a0f12',
     weight: 2,
     opacity: 1,
     fillOpacity: 0.9
