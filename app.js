@@ -6,9 +6,9 @@
 const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
 const NOMINATIM_URL = 'https://nominatim.openstreetmap.org/search';
 
-// Default center (US)
-const DEFAULT_LAT = 40.7128;
-const DEFAULT_LON = -74.006;
+// Default center (Austin, TX)
+const DEFAULT_LAT = 30.2672;
+const DEFAULT_LON = -97.7431;
 const DEFAULT_ZOOM = 12;
 
 let map;
